@@ -70,9 +70,9 @@ To order from JCLPCB: <br>
     <td><a href="https://core-electronics.com.au/0-100-2-54-mm-female-header-1x8-pin-straight.html" target="_blank">Core-Electronics</a></td>
   </tr>
   <tr>
-    <td>1x16 Female Header Pins</td>
+    <td>Micro SD Card Module</td>
     <td>1</td>
-    <td><a href="https://core-electronics.com.au/0-100-2-54-mm-female-header-1x16-pin-straight.html" target="_blank">Core-Electronics</a></td>
+    <td><a href="https://core-electronics.com.au/sparkfun-level-shifting-microsd-breakout.html" target="_blank">Core-Electronics</a></td>
   </tr>
   <tr>
     <td>4xAA Battery Holder with JST connectors</td>
