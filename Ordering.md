@@ -1,6 +1,23 @@
 
+# Ordering the PCB<br>
 
+To order the Printed Cirtuit Board (PCB). You need to download the <a href="https://github.com/TeacherFX/Classroom/blob/master/ClassroomGerber.zip">gerber file </a> and upload it to <a href="https://jlcpcb.com/quote#/?orderType=1&stencilWidth=100&stencilLength=100&stencilCounts=5&stencilLayer=2&stencilPly=1.6&steelmeshSellingPriceRecordNum=A8256537-5522-491C-965C-646F5842AEC9&purchaseNumber="> JLCPCB </a> for manufacturing.
 
+To order from JCLPCB: <br>
+1 - Click Add your gerber file
+![](https://github.com/TeacherFX/Images/blob/master/Click%20add%20Gerber.png)
+
+2 - Click Save to cart:<br>
+
+![](https://github.com/TeacherFX/Images/blob/master/Added.PNG)
+
+3 - Create an account (it's free) or continue with Google. <br>
+
+4 - With the current selection you will be ordering 10 PCBs which is the minimum order for a price around $2-$5. <br>
+
+5 - Click Check out Securely and follow the prompts (this is the same as any online purchase)
+
+# The equipment used in this kit are available through these links:
 <table>
   <tr>
     <th>Item</th>
@@ -63,3 +80,4 @@
     <td><a href="https://www.ebay.com/itm/6V-4AA-4xAA-battery-holder-with-JST-connector-for-arduino-/182204939517" target="_blank">Core-Electronics</a></td>
   </tr>
 </table><br>
+Alternatively for the Female Header Pins, purchase 4 of the 16 Female header pins and cut accordingly.
