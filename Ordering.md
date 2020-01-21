@@ -25,9 +25,9 @@ To order from JCLPCB: <br>
     <th>Link</th>
   </tr>
   <tr>
-    <td>LCD screen</td>
+    <td>Real Time Clock</td>
     <td>1</td>
-    <td><a href="https://www.sparkfun.com/products/14074" target="_blank">Sparkfun</a></td>
+    <td><a href="https://www.dfrobot.com/product-879.html" target="_blank">DFRobot</a></td>
   </tr>
   <tr>
     <td>BME280</td>
@@ -56,18 +56,18 @@ To order from JCLPCB: <br>
   </tr>
   <tr>
     <td>1x4 Female Header Pins</td>
-    <td>2</td>
+    <td>3</td>
     <td><a href="https://core-electronics.com.au/0-100-2-54-mm-female-header-1x4-pin-straight.html" target="_blank">Core-Electronics</a></td>
+  </tr>
+  <tr>
+    <td>1x7 Female Header Pins</td>
+    <td>2</td>
+    <td><a href="https://core-electronics.com.au/0-100-2-54-mm-female-header-1x7-pin-straight.html" target="_blank">Core-Electronics</a></td>
   </tr>
   <tr>
     <td>1x8 Female Header Pins</td>
     <td>2</td>
     <td><a href="https://core-electronics.com.au/0-100-2-54-mm-female-header-1x8-pin-straight.html" target="_blank">Core-Electronics</a></td>
-  </tr>
-  <tr>
-    <td>1x10 Female Header Pins</td>
-    <td>1</td>
-    <td><a href="https://core-electronics.com.au/0-100-2-54-mm-female-header-1x10-pin-straight.html" target="_blank">Core-Electronics</a></td>
   </tr>
   <tr>
     <td>1x16 Female Header Pins</td>
