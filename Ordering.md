@@ -27,7 +27,7 @@ To order from JCLPCB: <br>
   <tr>
     <td>Real Time Clock</td>
     <td>1</td>
-    <td><a href="https://www.dfrobot.com/product-879.html" target="_blank">DFRobot</a></td>
+    <td><a href="https://core-electronics.com.au/adafruit-pcf8523-real-time-clock-assembled-breakout-board.html" target="_blank">Core-Electronics</a></td>
   </tr>
   <tr>
     <td>BME280</td>
@@ -77,7 +77,7 @@ To order from JCLPCB: <br>
   <tr>
     <td>4xAA Battery Holder with JST connectors</td>
     <td>1</td>
-    <td><a href="https://www.ebay.com/itm/6V-4AA-4xAA-battery-holder-with-JST-connector-for-arduino-/182204939517" target="_blank">Core-Electronics</a></td>
+    <td><a href="https://www.ebay.com/itm/6V-4AA-4xAA-battery-holder-with-JST-connector-for-arduino-/182204939517" target="_blank">Ebay</a></td>
   </tr>
 </table><br>
 Alternatively for the Female Header Pins, purchase 4 of the 16 Female header pins and cut accordingly.
