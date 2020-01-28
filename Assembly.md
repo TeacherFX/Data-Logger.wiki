@@ -3,7 +3,7 @@ Please watch this video for tips on how to solder PCBs with through-hole compone
 https://www.youtube.com/watch?v=AqvHogekDI4
 <br>
 
-*** Instruction to be update - 28/01/2020 ***
+## *** Instruction to be update - 28/01/2020 ***
 1 - Solder the 3 Pin female headers onto the PCB at the labelled locations of DHT22 and Soil on the PCB<br>
 ![](https://github.com/TeacherFX/Images/blob/master/PCB%20Soil%20%20DHT%20Locations.png)<br><br>
 2 - Solder the Resistor onto the PCB<br>
