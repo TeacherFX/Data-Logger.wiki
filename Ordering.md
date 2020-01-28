@@ -13,7 +13,7 @@ To order from JCLPCB: <br>
 
 3 - Create an account (it's free) or continue with Google. <br>
 
-4 - With the current selection you will be ordering 10 PCBs which is the minimum order for a price around $2-$5. <br>
+4 - With the current selection you will be ordering 10 PCBs which is the minimum order for a price around $10-$15. <br>
 
 5 - Click Check out Securely and follow the prompts (this is the same as any online purchase)
 
