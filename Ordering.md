@@ -79,5 +79,10 @@ To order from JCLPCB: <br>
     <td>1</td>
     <td><a href="https://www.ebay.com/itm/6V-4AA-4xAA-battery-holder-with-JST-connector-for-arduino-/182204939517" target="_blank">Ebay</a></td>
   </tr>
+  <tr>
+    <td>Enclosure</td>
+    <td>1</td>
+    <td><a href="https://www.jaycar.com.au/sealed-abs-enclosure-171-x-121-x-55mm/p/HB6128" target="_blank">Jaycar</a></td>
+  </tr>
 </table><br>
 Alternatively for the Female Header Pins, purchase 4 of the 16 Female header pins and cut accordingly.
