@@ -17,7 +17,7 @@ To order from JCLPCB: <br>
 
 5 - Click Check out Securely and follow the prompts (this is the same as any online purchase)
 
-# The equipment used in this kit are available through these links:
+# The equipment used per kit is available through these links:
 <table>
   <tr>
     <th>Item</th>
