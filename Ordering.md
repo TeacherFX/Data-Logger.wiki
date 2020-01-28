@@ -75,6 +75,12 @@ To order from JCLPCB: <br>
     <td><a href="https://core-electronics.com.au/sparkfun-level-shifting-microsd-breakout.html" target="_blank">Core-Electronics</a></td>
   </tr>
   <tr>
+    <td>Micro SD Card 16GB</td>
+    <td>1</td>
+    <td><a href="https://core-electronics.com.au/sd-microsd-memory-card-16gb-class-10-adapter-included-39301.html" target="_blank">Core-Electronics</a></td>
+  </tr>
+
+  <tr>
     <td>4xAA Battery Holder with JST connectors</td>
     <td>1</td>
     <td><a href="https://www.ebay.com/itm/6V-4AA-4xAA-battery-holder-with-JST-connector-for-arduino-/182204939517" target="_blank">Ebay</a></td>
