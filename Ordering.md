@@ -84,5 +84,10 @@ To order from JCLPCB: <br>
     <td>1</td>
     <td><a href="https://www.jaycar.com.au/sealed-abs-enclosure-171-x-121-x-55mm/p/HB6128" target="_blank">Jaycar</a></td>
   </tr>
+  <tr>
+    <td>Cable Gland</td>
+    <td>1</td>
+    <td><a href="https://www.jaycar.com.au/4-8mm-dia-waterproof-cable-glands-pk-2/p/HP0724" target="_blank">Jaycar</a></td>
+  </tr>
 </table><br>
 Alternatively for the Female Header Pins, purchase 4 of the 16 Female header pins and cut accordingly.
