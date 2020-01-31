@@ -11,7 +11,7 @@ https://www.youtube.com/watch?v=AqvHogekDI4
 
 4 - Mark a line on the enclosure in the centre of the indented part of the PCB<br>
 
-2 - Drill a 17mm hole for the cable gland to fit into, insert cable gland and hand tighten<br>
+2 - Drill a 18mm hole for the cable gland to fit into, insert cable gland and hand tighten<br>
 
 2 - Mount the sensors onto their labelled locations.<br>
 ### You are now ready to <a href="https://github.com/TeacherFX/Classroom/wiki/Programming-the-microprocessor"> Program your Firebeetle</a>
