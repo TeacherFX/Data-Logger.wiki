@@ -98,7 +98,7 @@ To order from JCLPCB: <br>
   <tr>
     <td>Step Drill bit 4-30mm (for ~18mm hole)</td>
     <td>1</td>
-    <td><a href="https://www.bunnings.com.au/craftright-10-30mm-step-drill-bit_p6290411" target="_blank">Bunnungs</a></td>
+    <td><a href="https://www.bunnings.com.au/craftright-10-30mm-step-drill-bit_p6290411" target="_blank">Bunnings</a></td>
   </tr>
 </table><br>
 Alternatively for the Female Header Pins, purchase 4 of the 16 Female header pins and cut accordingly.
