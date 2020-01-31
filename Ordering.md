@@ -111,11 +111,6 @@ To order from JCLPCB: <br>
     <td><a href="https://www.bunnings.com.au/ozito-10w-trigger-flow-glue-gun_p6290184" target="_blank">Bunnings</a></td>
   </tr>
   <tr>
-    <td>Hot Glue gun</td>
-    <td>1</td>
-    <td><a href="https://www.bunnings.com.au/ozito-10w-trigger-flow-glue-gun_p6290184" target="_blank">Bunnings</a></td>
-  </tr>
-  <tr>
     <td>Hot Glue sticks</td>
     <td>1 pack</td>
     <td><a href="https://www.bunnings.com.au/craftright-hot-glue-gun-sticks-12-pack_p6330017" target="_blank">Bunnings</a></td>
