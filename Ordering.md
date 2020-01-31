@@ -105,6 +105,21 @@ To order from JCLPCB: <br>
     <td>1 Pack</td>
     <td><a href="https://www.bunnings.com.au/gardman-12-x-12mm-600mm-hardwood-garden-stake-6-pack_p3040702" target="_blank">Bunnings</a></td>
   </tr>
+  <tr>
+    <td>Hot Glue gun</td>
+    <td>1</td>
+    <td><a href="https://www.bunnings.com.au/ozito-10w-trigger-flow-glue-gun_p6290184" target="_blank">Bunnings</a></td>
+  </tr>
+  <tr>
+    <td>Hot Glue gun</td>
+    <td>1</td>
+    <td><a href="https://www.bunnings.com.au/ozito-10w-trigger-flow-glue-gun_p6290184" target="_blank">Bunnings</a></td>
+  </tr>
+  <tr>
+    <td>Hot Glue sticks</td>
+    <td>1 pack</td>
+    <td><a href="https://www.bunnings.com.au/craftright-hot-glue-gun-sticks-12-pack_p6330017" target="_blank">Bunnings</a></td>
+  </tr>
 </table><br>
 
 
