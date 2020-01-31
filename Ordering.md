@@ -100,5 +100,12 @@ To order from JCLPCB: <br>
     <td>1</td>
     <td><a href="https://www.bunnings.com.au/craftright-10-30mm-step-drill-bit_p6290411" target="_blank">Bunnings</a></td>
   </tr>
+  <tr>
+    <td>Garden Stakes</td>
+    <td>1 Pack</td>
+    <td><a href="https://www.bunnings.com.au/gardman-12-x-12mm-600mm-hardwood-garden-stake-6-pack_p3040702" target="_blank">Bunnings</a></td>
+  </tr>
 </table><br>
+
+
 Alternatively for the Female Header Pins, purchase 4 of the <a href="https://core-electronics.com.au/0-100-2-54-mm-female-header-1x16-pin-straight.html" target="_blank">16 Female header</a> pins and cut accordingly.
