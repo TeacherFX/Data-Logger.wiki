@@ -95,5 +95,10 @@ To order from JCLPCB: <br>
     <td>1</td>
     <td><a href="https://www.jaycar.com.au/4-8mm-dia-waterproof-cable-glands-pk-2/p/HP0724" target="_blank">Jaycar</a></td>
   </tr>
+  <tr>
+    <td>Step Drill bit 4-30mm (for ~18mm hole)</td>
+    <td>1</td>
+    <td><a href="https://www.bunnings.com.au/craftright-10-30mm-step-drill-bit_p6290411" target="_blank">Jaycar</a></td>
+  </tr>
 </table><br>
 Alternatively for the Female Header Pins, purchase 4 of the 16 Female header pins and cut accordingly.
