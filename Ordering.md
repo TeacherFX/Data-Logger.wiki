@@ -101,4 +101,4 @@ To order from JCLPCB: <br>
     <td><a href="https://www.bunnings.com.au/craftright-10-30mm-step-drill-bit_p6290411" target="_blank">Bunnings</a></td>
   </tr>
 </table><br>
-Alternatively for the Female Header Pins, purchase 4 of the 16 Female header pins and cut accordingly.
+Alternatively for the Female Header Pins, purchase 4 of the <a href="https://core-electronics.com.au/0-100-2-54-mm-female-header-1x16-pin-straight.html" target="_blank">16 Female header</a> pins and cut accordingly.
